@@ -1,0 +1,27 @@
+{
+  "project_id": "E-01",
+  "data_origin": "synthetic_solar_cf_and_electrochemistry",
+  "cities": [
+    {
+      "city": "Jodhpur",
+      "CF": 0.31,
+      "V_cell_V": 1.7273396238557333,
+      "SEC_kWh_kg": 47.348286244907946,
+      "LCOH_USD_kg": 3.8545757510188974
+    },
+    {
+      "city": "Bhuj",
+      "CF": 0.34,
+      "V_cell_V": 1.7273396238557333,
+      "SEC_kWh_kg": 47.348286244907946,
+      "LCOH_USD_kg": 3.7261408173768182
+    },
+    {
+      "city": "Chennai",
+      "CF": 0.25,
+      "V_cell_V": 1.7273396238557333,
+      "SEC_kWh_kg": 47.348286244907946,
+      "LCOH_USD_kg": 4.840279737656915
+    }
+  ]
+}
